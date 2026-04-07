@@ -1,21 +1,29 @@
 import React from "react";
-import { StyleSheet, View } from "react-native";
+import { StyleSheet, TouchableOpacity, Text } from "react-native";
 
 type MeuBotaoProps = {
   children: React.ReactNode;
 };
 
 const MeuBotao = ({ children }: MeuBotaoProps) => {
-  return <View style={estilo.botao}>{children}</View>;
+  return (
+    <TouchableOpacity style={styles.botao} onPress={() => {}}>
+      <Text style={styles.texto}>Entrar</Text>
+    </TouchableOpacity>
+  );
 };
 
-const estilo = StyleSheet.create({
+const styles = StyleSheet.create({
   botao: {
     width: "100%",
-    backgroundColor: "#f438ac",
-    borderRadius: 20,
-    padding: 10,
+    backgroundColor: "#ff4da6",
+    padding: 15,
+    borderRadius: 10,
     alignItems: "center",
+  },
+  texto: {
+    color: "#fff",
+    fontSize: 16,
   },
 });
 
